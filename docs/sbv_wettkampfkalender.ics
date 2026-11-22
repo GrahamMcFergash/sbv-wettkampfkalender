@@ -316,22 +316,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:18da2f23109ff4f8881a@turniertools.sbv
-DTSTAMP:20261113T000000Z
-LAST-MODIFIED:20261113T000000Z
-SEQUENCE:4
+DTSTAMP:20261122T000000Z
+LAST-MODIFIED:20261122T000000Z
+SEQUENCE:5
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:🏆 SV Koweg Görlitzz: Hallenwettkampf 2 x 18 m
+SUMMARY:SV Koweg Görlitzz: Hallenwettkampf 2 x 18 m
 LOCATION:Görlitz
-URL:https://www.sachsenbogen.de/dbdata/wettkampf/Ce03d42a65940f8cdf679cd60e
- 72801df.pdf
-ATTACH;FMTTYPE=application/pdf:https://www.sachsenbogen.de/dbdata/wettkampf
- /Ce03d42a65940f8cdf679cd60e72801df.pdf
-DESCRIPTION:Ausschreibung: https://www.sachsenbogen.de/dbdata/wettkampf/Ce0
- 3d42a65940f8cdf679cd60e72801df.pdf\nBeginn: 09:00 Uhr\nOrt: Görlitz\nKlas
- sen/Hinweis: alle Klassen\nAusrichter: SV Koweg Görlitzz\nRanglistenturni
- er\nSterne berechtigt\nQuelle: Wettkampfkalender des SBV (PDF auf sachsenb
- ogen.de)
+DESCRIPTION:Ort: Görlitz\nKlassen/Hinweis: alle Klassen\nAusrichter: SV Ko
+ weg Görlitzz\nRanglistenturnier\nSterne berechtigt\nQuelle: Wettkampfkale
+ nder des SBV (PDF auf sachsenbogen.de)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
