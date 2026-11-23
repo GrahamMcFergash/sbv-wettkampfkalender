@@ -330,21 +330,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c3fc1784309c43ba4b64@turniertools.sbv
-DTSTAMP:20261112T000000Z
-LAST-MODIFIED:20261112T000000Z
-SEQUENCE:0
+DTSTAMP:20261123T000000Z
+LAST-MODIFIED:20261123T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
-SUMMARY:🏆 Chemnitz: 1. Runde 1. Landesliga Halle 18m BoV
+SUMMARY:Chemnitz: 1. Runde 1. Landesliga Halle 18m BoV
 LOCATION:Chemnitz
-URL:https://www.sachsenbogen.de/dbdata/wettkampf/Cdd78052f96a921ab5e62f2ded
- e65a5b7.pdf
-ATTACH;FMTTYPE=application/pdf:https://www.sachsenbogen.de/dbdata/wettkampf
- /Cdd78052f96a921ab5e62f2dede65a5b7.pdf
-DESCRIPTION:Ausschreibung: https://www.sachsenbogen.de/dbdata/wettkampf/Cdd
- 78052f96a921ab5e62f2dede65a5b7.pdf\nBeginn: 10:00 Uhr\nOrt: Chemnitz\nKlas
- sen/Hinweis: gemeldete Vereinsmannschaften\nQuelle: Wettkampfkalender des 
- SBV (PDF auf sachsenbogen.de)
+DESCRIPTION:Ort: Chemnitz\nKlassen/Hinweis: gemeldete Vereinsmannschaften\n
+ Quelle: Wettkampfkalender des SBV (PDF auf sachsenbogen.de)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -358,24 +352,6 @@ SUMMARY:Dohna: 1. Runde 2. Landesliga Halle 18m BoV
 LOCATION:Dohna
 DESCRIPTION:Ort: Dohna\nKlassen/Hinweis: gemeldete Vereinsmannschaften\nQue
  lle: Wettkampfkalender des SBV (PDF auf sachsenbogen.de)
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f82574d236c67ccf668d@turniertools.sbv
-DTSTAMP:20261112T000000Z
-LAST-MODIFIED:20261112T000000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
-SUMMARY:🏆 BSC Chemnitz-Rabenstein: Landesliga BoV - Liga 2 - Hinrunde
-URL:https://www.sachsenbogen.de/dbdata/wettkampf/C37ec699c035df228f0ba2a12e
- f472c32.pdf
-ATTACH;FMTTYPE=application/pdf:https://www.sachsenbogen.de/dbdata/wettkampf
- /C37ec699c035df228f0ba2a12ef472c32.pdf
-DESCRIPTION:Ausschreibung: https://www.sachsenbogen.de/dbdata/wettkampf/C37
- ec699c035df228f0ba2a12ef472c32.pdf\nBeginn: 10:00 Uhr\nAusrichter: BSC Che
- mnitz-Rabenstein\nQuelle: Seite Ausschreibungen des SBV (nicht im PDF-Wett
- kampfkalender)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
