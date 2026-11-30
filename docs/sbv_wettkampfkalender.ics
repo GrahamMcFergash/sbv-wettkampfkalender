@@ -368,21 +368,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:86eaaf8ed3782e1af481@turniertools.sbv
-DTSTAMP:20261113T000000Z
-LAST-MODIFIED:20261113T000000Z
-SEQUENCE:4
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
+SEQUENCE:5
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
-SUMMARY:🏆 Döbelner BS 72: Stiefelpokal Hallenwettkampf 2 x 18 m
+SUMMARY:Döbelner BS 72: Stiefelpokal Hallenwettkampf 2 x 18 m
 LOCATION:Döbeln
-URL:https://www.sachsenbogen.de/dbdata/wettkampf/C83eb448a4cdeb3b54828cb3a6
- 3f37a84.pdf
-ATTACH;FMTTYPE=application/pdf:https://www.sachsenbogen.de/dbdata/wettkampf
- /C83eb448a4cdeb3b54828cb3a63f37a84.pdf
-DESCRIPTION:Ausschreibung: https://www.sachsenbogen.de/dbdata/wettkampf/C83
- eb448a4cdeb3b54828cb3a63f37a84.pdf\nOrt: Döbeln\nKlassen/Hinweis: alle Kl
- assen\nAusrichter: Döbelner BS 72\nRanglistenturnier\nSterne berechtigt\n
- Quelle: Wettkampfkalender des SBV (PDF auf sachsenbogen.de)
+DESCRIPTION:Ort: Döbeln\nKlassen/Hinweis: alle Klassen\nAusrichter: Döbel
+ ner BS 72\nRanglistenturnier\nSterne berechtigt\nQuelle: Wettkampfkalender
+  des SBV (PDF auf sachsenbogen.de)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -503,16 +498,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6ebd70cb5019c11e4198@turniertools.sbv
-DTSTAMP:20261113T000000Z
-LAST-MODIFIED:20261113T000000Z
-SEQUENCE:4
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
+SEQUENCE:5
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270110
-SUMMARY:BSC Glauchau: offene Vereinsmeisterschaft 2 x 18 m
+SUMMARY:🏆 BSC Glauchau: offene Vereinsmeisterschaft 2 x 18 m
 LOCATION:Glauchau
-DESCRIPTION:Ort: Glauchau\nKlassen/Hinweis: alle Klassen\nAusrichter: BSC G
- lauchau\nRanglistenturnier\nSterne berechtigt\nQuelle: Wettkampfkalender d
- es SBV (PDF auf sachsenbogen.de)
+URL:https://www.sachsenbogen.de/dbdata/wettkampf/C1473be15d58e26cdaadebda73
+ cb5f960.pdf
+ATTACH;FMTTYPE=application/pdf:https://www.sachsenbogen.de/dbdata/wettkampf
+ /C1473be15d58e26cdaadebda73cb5f960.pdf
+DESCRIPTION:Ausschreibung: https://www.sachsenbogen.de/dbdata/wettkampf/C14
+ 73be15d58e26cdaadebda73cb5f960.pdf\nBeginn: 18:00 Uhr\nOrt: Glauchau\nKlas
+ sen/Hinweis: alle Klassen\nAusrichter: BSC Glauchau\nRanglistenturnier\nSt
+ erne berechtigt\nQuelle: Wettkampfkalender des SBV (PDF auf sachsenbogen.d
+ e)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
