@@ -382,22 +382,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cb1ff7ace2b8ce98d139@turniertools.sbv
-DTSTAMP:20261113T000000Z
-LAST-MODIFIED:20261113T000000Z
-SEQUENCE:4
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:5
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:🏆 MoGoNo Leipzig: 32. Leipziger Hallenturnier 2 x 18 m
+SUMMARY:MoGoNo Leipzig: 32. Leipziger Hallenturnier 2 x 18 m
 LOCATION:Leipzig
-URL:https://www.sachsenbogen.de/dbdata/wettkampf/C0fe9614046b3e362aec3d94a9
- dc23f96.pdf
-ATTACH;FMTTYPE=application/pdf:https://www.sachsenbogen.de/dbdata/wettkampf
- /C0fe9614046b3e362aec3d94a9dc23f96.pdf
-DESCRIPTION:Ausschreibung: https://www.sachsenbogen.de/dbdata/wettkampf/C0f
- e9614046b3e362aec3d94a9dc23f96.pdf\nBeginn: 10:00 Uhr\nOrt: Leipzig\nKlass
- en/Hinweis: alle Klassen\nAusrichter: MoGoNo Leipzig\nRanglistenturnier\nS
- terne berechtigt\nQuelle: Wettkampfkalender des SBV (PDF auf sachsenbogen.
- de)
+DESCRIPTION:Ort: Leipzig\nKlassen/Hinweis: alle Klassen\nAusrichter: MoGoNo
+  Leipzig\nRanglistenturnier\nSterne berechtigt\nQuelle: Wettkampfkalender 
+ des SBV (PDF auf sachsenbogen.de)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -538,16 +532,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7c58231b7eed2938bf11@turniertools.sbv
-DTSTAMP:20261113T000000Z
-LAST-MODIFIED:20261113T000000Z
-SEQUENCE:1
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:SBV: Sachsenmeisterschaft Halle Erw.+Kinder – 2 x 18 m
+SUMMARY:🏆 SBV: Sachsenmeisterschaft Halle Erw.+Kinder – 2 x 18 m
 LOCATION:Döbeln
-DESCRIPTION:Ort: Döbeln\nKlassen/Hinweis: alle Klassen\nAusrichter: SBV\nR
- anglistenturnier\nSterne berechtigt\nQuelle: Wettkampfkalender des SBV (PD
- F auf sachsenbogen.de)
+URL:https://www.sachsenbogen.de/dbdata/wettkampf/C24adcaeec5af5eca163ac4ae6
+ 754def1.pdf
+ATTACH;FMTTYPE=application/pdf:https://www.sachsenbogen.de/dbdata/wettkampf
+ /C24adcaeec5af5eca163ac4ae6754def1.pdf
+DESCRIPTION:Ausschreibung: https://www.sachsenbogen.de/dbdata/wettkampf/C24
+ adcaeec5af5eca163ac4ae6754def1.pdf\nBeginn: 8:00 Uhr\nOrt: Döbeln\nKlasse
+ n/Hinweis: alle Klassen\nAusrichter: SBV\nRanglistenturnier\nSterne berech
+ tigt\nQuelle: Wettkampfkalender des SBV (PDF auf sachsenbogen.de)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
