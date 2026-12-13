@@ -396,40 +396,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3219897a82c86cf5d8b9@turniertools.sbv
-DTSTAMP:20261113T000000Z
-LAST-MODIFIED:20261113T000000Z
-SEQUENCE:4
+DTSTAMP:20261213T000000Z
+LAST-MODIFIED:20261213T000000Z
+SEQUENCE:5
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261206
-SUMMARY:🏆 Dresdner BV: 30. Adventswettkampf 2 x 18 m
+SUMMARY:Dresdner BV: 30. Adventswettkampf 2 x 18 m
 LOCATION:Dresden
-URL:https://www.sachsenbogen.de/dbdata/wettkampf/C3b2f3501d3769d1bb9a40f1ac
- 470844c.pdf
-ATTACH;FMTTYPE=application/pdf:https://www.sachsenbogen.de/dbdata/wettkampf
- /C3b2f3501d3769d1bb9a40f1ac470844c.pdf
-DESCRIPTION:Ausschreibung: https://www.sachsenbogen.de/dbdata/wettkampf/C3b
- 2f3501d3769d1bb9a40f1ac470844c.pdf\nBeginn: 18:30 Uhr\nOrt: Dresden\nKlass
- en/Hinweis: alle Klassen\nAusrichter: Dresdner BV\nRanglistenturnier\nSter
- ne berechtigt\nQuelle: Wettkampfkalender des SBV (PDF auf sachsenbogen.de)
+DESCRIPTION:Ort: Dresden\nKlassen/Hinweis: alle Klassen\nAusrichter: Dresdn
+ er BV\nRanglistenturnier\nSterne berechtigt\nQuelle: Wettkampfkalender des
+  SBV (PDF auf sachsenbogen.de)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8a9a05a00e9a17eb1f9d@turniertools.sbv
-DTSTAMP:20261113T000000Z
-LAST-MODIFIED:20261113T000000Z
-SEQUENCE:1
+DTSTAMP:20261213T000000Z
+LAST-MODIFIED:20261213T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:🏆 SV Niederau: Hallenwettkampf 2 x 18 m
+SUMMARY:SV Niederau: Hallenwettkampf 2 x 18 m
 LOCATION:Niederau
-URL:https://www.sachsenbogen.de/dbdata/wettkampf/Cf308c99d93b18896f9e24a368
- da38af9.pdf
-ATTACH;FMTTYPE=application/pdf:https://www.sachsenbogen.de/dbdata/wettkampf
- /Cf308c99d93b18896f9e24a368da38af9.pdf
-DESCRIPTION:Ausschreibung: https://www.sachsenbogen.de/dbdata/wettkampf/Cf3
- 08c99d93b18896f9e24a368da38af9.pdf\nOrt: Niederau\nKlassen/Hinweis: alle K
- lassen\nAusrichter: SV Niederau\nRanglistenturnier\nSterne berechtigt\nQue
- lle: Wettkampfkalender des SBV (PDF auf sachsenbogen.de)
+DESCRIPTION:Ort: Niederau\nKlassen/Hinweis: alle Klassen\nAusrichter: SV Ni
+ ederau\nRanglistenturnier\nSterne berechtigt\nQuelle: Wettkampfkalender de
+ s SBV (PDF auf sachsenbogen.de)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -649,16 +639,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:959f534f56794d4c93f4@turniertools.sbv
-DTSTAMP:20261113T000000Z
-LAST-MODIFIED:20261113T000000Z
-SEQUENCE:1
+DTSTAMP:20261213T000000Z
+LAST-MODIFIED:20261213T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:SV Koweg Görlit: Hallenwettkampf  900er Runde (1x18m\,2x25m)
+SUMMARY:🏆 SV Koweg Görlit: Hallenwettkampf  900er Runde (1x18m\,2x25m)
 LOCATION:Görlitz
-DESCRIPTION:Ort: Görlitz\nKlassen/Hinweis: alle Klassen\nAusrichter: SV Ko
- weg Görlit\nRanglistenturnier\nQuelle: Wettkampfkalender des SBV (PDF auf
-  sachsenbogen.de)
+URL:https://www.sachsenbogen.de/dbdata/wettkampf/Cdfcd1b91869cb0972b5832850
+ 6bf15e0.pdf
+ATTACH;FMTTYPE=application/pdf:https://www.sachsenbogen.de/dbdata/wettkampf
+ /Cdfcd1b91869cb0972b58328506bf15e0.pdf
+DESCRIPTION:Ausschreibung: https://www.sachsenbogen.de/dbdata/wettkampf/Cdf
+ cd1b91869cb0972b58328506bf15e0.pdf\nOrt: Görlitz\nKlassen/Hinweis: alle K
+ lassen\nAusrichter: SV Koweg Görlit\nRanglistenturnier\nQuelle: Wettkampf
+ kalender des SBV (PDF auf sachsenbogen.de)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
