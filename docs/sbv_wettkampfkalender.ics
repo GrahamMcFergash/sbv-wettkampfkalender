@@ -424,21 +424,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4a14c4a239447b103839@turniertools.sbv
-DTSTAMP:20261113T000000Z
-LAST-MODIFIED:20261113T000000Z
-SEQUENCE:4
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+SEQUENCE:5
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:🏆 Dresden: 1. Runde Landesliga Halle 18m Rc
+SUMMARY:Dresden: 1. Runde Landesliga Halle 18m Rc
 LOCATION:Dresden
-URL:https://www.sachsenbogen.de/dbdata/wettkampf/C5b1ce3f82ebc428e6a096a0e6
- bf0c004.pdf
-ATTACH;FMTTYPE=application/pdf:https://www.sachsenbogen.de/dbdata/wettkampf
- /C5b1ce3f82ebc428e6a096a0e6bf0c004.pdf
-DESCRIPTION:Ausschreibung: https://www.sachsenbogen.de/dbdata/wettkampf/C5b
- 1ce3f82ebc428e6a096a0e6bf0c004.pdf\nBeginn: 10:00 Uhr\nOrt: Dresden\nKlass
- en/Hinweis: gemeldete Vereinsmannschaften\nRanglistenturnier\nSterne berec
- htigt\nQuelle: Wettkampfkalender des SBV (PDF auf sachsenbogen.de)
+DESCRIPTION:Ort: Dresden\nKlassen/Hinweis: gemeldete Vereinsmannschaften\nR
+ anglistenturnier\nSterne berechtigt\nQuelle: Wettkampfkalender des SBV (PD
+ F auf sachsenbogen.de)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
