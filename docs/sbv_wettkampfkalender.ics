@@ -452,28 +452,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ad2aa127636bb7743be1@turniertools.sbv
-DTSTAMP:20261113T000000Z
-LAST-MODIFIED:20261113T000000Z
-SEQUENCE:4
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+SEQUENCE:5
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
-SUMMARY:🏆 FCE Aue: 32. Weihnachtspokal 2 x 18 m
+SUMMARY:FCE Aue: 32. Weihnachtspokal 2 x 18 m
 LOCATION:Schneeberg
-URL:https://www.sachsenbogen.de/dbdata/wettkampf/C28bb46615b1494254dbc20d47
- 2dfb9a3.pdf
-ATTACH;FMTTYPE=application/pdf:https://www.sachsenbogen.de/dbdata/wettkampf
- /C28bb46615b1494254dbc20d472dfb9a3.pdf
-DESCRIPTION:Ausschreibung: https://www.sachsenbogen.de/dbdata/wettkampf/C28
- bb46615b1494254dbc20d472dfb9a3.pdf\nBeginn: 08:30 Uhr\nOrt: Schneeberg\nKl
- assen/Hinweis: alle Klassen\nAusrichter: FCE Aue\nRanglistenturnier\nStern
- e berechtigt\nQuelle: Wettkampfkalender des SBV (PDF auf sachsenbogen.de)
+DESCRIPTION:Ort: Schneeberg\nKlassen/Hinweis: alle Klassen\nAusrichter: FCE
+  Aue\nRanglistenturnier\nSterne berechtigt\nQuelle: Wettkampfkalender des 
+ SBV (PDF auf sachsenbogen.de)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6ebd70cb5019c11e4198@turniertools.sbv
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
-SEQUENCE:5
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+SEQUENCE:6
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270110
 SUMMARY:🏆 BSC Glauchau: offene Vereinsmeisterschaft 2 x 18 m
@@ -482,11 +477,21 @@ URL:https://www.sachsenbogen.de/dbdata/wettkampf/C1473be15d58e26cdaadebda73
  cb5f960.pdf
 ATTACH;FMTTYPE=application/pdf:https://www.sachsenbogen.de/dbdata/wettkampf
  /C1473be15d58e26cdaadebda73cb5f960.pdf
-DESCRIPTION:Ausschreibung: https://www.sachsenbogen.de/dbdata/wettkampf/C14
- 73be15d58e26cdaadebda73cb5f960.pdf\nBeginn: 18:00 Uhr\nOrt: Glauchau\nKlas
- sen/Hinweis: alle Klassen\nAusrichter: BSC Glauchau\nRanglistenturnier\nSt
- erne berechtigt\nQuelle: Wettkampfkalender des SBV (PDF auf sachsenbogen.d
- e)
+ATTACH;FMTTYPE=application/pdf:https://www.sachsenbogen.de/dbdata/wettkampf
+ /C010cfc48752fb49bd278f6aaf0e56381.pdf
+ATTACH;FMTTYPE=application/pdf:https://www.sachsenbogen.de/dbdata/wettkampf
+ /Cf4c8b8c8b37aee5fdd3867709e2bf333.pdf
+ATTACH;FMTTYPE=application/pdf:https://www.sachsenbogen.de/dbdata/wettkampf
+ /Cb7d4c96c9ec398744d4bd48770abeeb4.pdf
+DESCRIPTION:Ausschreibung 08./09.01.2027: https://www.sachsenbogen.de/dbdat
+ a/wettkampf/C1473be15d58e26cdaadebda73cb5f960.pdf\nAusschreibung 08.01.202
+ 7: https://www.sachsenbogen.de/dbdata/wettkampf/C010cfc48752fb49bd278f6aaf
+ 0e56381.pdf\nAusschreibung 09.01.2027: https://www.sachsenbogen.de/dbdata/
+ wettkampf/Cf4c8b8c8b37aee5fdd3867709e2bf333.pdf\nAusschreibung 09.01.2027:
+  https://www.sachsenbogen.de/dbdata/wettkampf/Cb7d4c96c9ec398744d4bd48770a
+ beeb4.pdf\nBeginn: 18:00 Uhr\nOrt: Glauchau\nKlassen/Hinweis: alle Klassen
+ \nAusrichter: BSC Glauchau\nRanglistenturnier\nSterne berechtigt\nQuelle: 
+ Wettkampfkalender des SBV (PDF auf sachsenbogen.de)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
