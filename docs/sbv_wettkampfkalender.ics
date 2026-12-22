@@ -652,15 +652,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2b1312dea54cb1b0c0ec@turniertools.sbv
-DTSTAMP:20261028T000000Z
-LAST-MODIFIED:20261028T000000Z
-SEQUENCE:0
+DTSTAMP:20261222T000000Z
+LAST-MODIFIED:20261222T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:DBSV: Verbandspokal Erwachsene
+SUMMARY:🏆 DBSV: Verbandspokal Erwachsene
 LOCATION:Heiligenstadt (TH)
-DESCRIPTION:Ort: Heiligenstadt (TH)\nDisziplin: Scheibe\nAusrichter: DBSV\n
- Ausrichter vor Ort: Eichsfelder Bogengilde\nQuelle: DBSV (dbsv1959.de)
+URL:https://www.dbsv1959.de/images/Dokumente/2027-Daten/Ausschreibungen/EVP
+ _2027.pdf
+ATTACH;FMTTYPE=application/pdf:https://www.dbsv1959.de/images/Dokumente/202
+ 7-Daten/Ausschreibungen/EVP_2027.pdf
+DESCRIPTION:Ausschreibung: https://www.dbsv1959.de/images/Dokumente/2027-Da
+ ten/Ausschreibungen/EVP_2027.pdf\nOrt: Heiligenstadt (TH)\nDisziplin: Sche
+ ibe\nAusrichter: DBSV\nAusrichter vor Ort: Eichsfelder Bogengilde\nQuelle:
+  DBSV (dbsv1959.de)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -684,15 +690,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ca9cf9742e6856d162d5@turniertools.sbv
-DTSTAMP:20261028T000000Z
-LAST-MODIFIED:20261028T000000Z
-SEQUENCE:0
+DTSTAMP:20261222T000000Z
+LAST-MODIFIED:20261222T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270222
-SUMMARY:DBSV: Deutsche Meisterschaft Halle Rec und CU
+SUMMARY:🏆 DBSV: Deutsche Meisterschaft Halle Rec und CU
 LOCATION:Messkirch (BW)
-DESCRIPTION:Ort: Messkirch (BW)\nDisziplin: Scheibe\nAusrichter: DBSV\nAusr
- ichter vor Ort: SV Altheim-Thalheim\nQuelle: DBSV (dbsv1959.de)
+URL:https://www.dbsv1959.de/images/Dokumente/2027-Daten/Ausschreibungen/Hal
+ le_BmV_2027.pdf
+ATTACH;FMTTYPE=application/pdf:https://www.dbsv1959.de/images/Dokumente/202
+ 7-Daten/Ausschreibungen/Halle_BmV_2027.pdf
+DESCRIPTION:Ausschreibung: https://www.dbsv1959.de/images/Dokumente/2027-Da
+ ten/Ausschreibungen/Halle_BmV_2027.pdf\nOrt: Messkirch (BW)\nDisziplin: Sc
+ heibe\nAusrichter: DBSV\nAusrichter vor Ort: SV Altheim-Thalheim\nQuelle: 
+ DBSV (dbsv1959.de)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -789,15 +801,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e3b900b9ae01d565fec4@turniertools.sbv
-DTSTAMP:20261028T000000Z
-LAST-MODIFIED:20261028T000000Z
-SEQUENCE:0
+DTSTAMP:20261222T000000Z
+LAST-MODIFIED:20261222T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270322
-SUMMARY:DBSV: Deutsche Meisterschaft Halle BoV
+SUMMARY:🏆 DBSV: Deutsche Meisterschaft Halle BoV
 LOCATION:Messkirch (BW)
-DESCRIPTION:Ort: Messkirch (BW)\nDisziplin: Scheibe\nAusrichter: DBSV\nAusr
- ichter vor Ort: SV Altheim-Thalheim\nQuelle: DBSV (dbsv1959.de)
+URL:https://www.dbsv1959.de/images/Dokumente/2027-Daten/Ausschreibungen/Hal
+ le_BoV_2027.pdf
+ATTACH;FMTTYPE=application/pdf:https://www.dbsv1959.de/images/Dokumente/202
+ 7-Daten/Ausschreibungen/Halle_BoV_2027.pdf
+DESCRIPTION:Ausschreibung: https://www.dbsv1959.de/images/Dokumente/2027-Da
+ ten/Ausschreibungen/Halle_BoV_2027.pdf\nOrt: Messkirch (BW)\nDisziplin: Sc
+ heibe\nAusrichter: DBSV\nAusrichter vor Ort: SV Altheim-Thalheim\nQuelle: 
+ DBSV (dbsv1959.de)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
